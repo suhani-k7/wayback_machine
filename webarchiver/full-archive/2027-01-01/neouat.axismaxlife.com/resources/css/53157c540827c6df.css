@@ -1,0 +1,184 @@
+/**
+ * Securiti cc-banner base + Axis Max Life domain theme
+ * (parity with cc-color-override--1085510111 / cmp-theme--1085510111).
+ */
+.aml-cc-banner.cc-window.cc-banner.aml-cc-theme-axm {
+  --prefTextColor: #171a21;
+  --prefBodyColor: #f5f5f5;
+  --prefFooterColor: #ffffff;
+  --prefButtonColor: #f5e8ed;
+  --prefButtonTextColor: #97144d;
+  --prefLinkColor: #0092db;
+  --prefFocusRingColor: #97144d;
+  direction: ltr;
+}
+
+.aml-cc-banner[hidden] {
+  display: none !important;
+}
+
+.aml-cc-banner.cc-window.cc-banner :focus,
+.aml-cc-banner.cc-window.cc-banner :focus-visible {
+  outline-offset: 2px;
+  box-shadow: none !important;
+  outline: 1px solid var(--prefFocusRingColor, #97144d) !important;
+}
+
+.aml-cc-banner.cc-window {
+  position: fixed;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-size: 14px;
+  line-height: 1.5em;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 9999;
+  opacity: 1;
+  color: var(--prefTextColor, #171a21);
+  background-color: var(--prefBodyColor, #f5f5f5) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.aml-cc-banner.cc-banner {
+  width: 100%;
+  padding: 0 150px 0 !important;
+}
+
+.aml-cc-banner.cc-bottom {
+  inset-inline-start: 0;
+  inset-inline-end: 0;
+  bottom: 0;
+}
+
+.aml-cc-banner .cc-message-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.aml-cc-banner .cc-message {
+  display: block;
+  padding: 0 32px 0 !important;
+  margin-inline-end: 24px;
+}
+
+.aml-cc-banner .cc-message p {
+  margin: 0;
+  margin-top: 2px;
+  font-size: 10px !important;
+  line-height: 15px;
+}
+
+.aml-cc-banner .cc-message p:focus,
+.aml-cc-banner .cc-message p:focus-visible {
+  outline: 0;
+}
+
+.aml-cc-banner .cc-header {
+  font-size: 12px !important;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  color: var(--prefTextColor, #171a21);
+}
+
+.aml-cc-banner .cc-message strong {
+  font-size: 12px !important;
+}
+
+.aml-cc-banner .cc-message-container a,
+.aml-cc-banner.cc-banner .cc-message p a,
+.aml-cc-banner .cc-message a span {
+  color: var(--prefLinkColor, #0092db) !important;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.aml-cc-banner .cc-link,
+.aml-cc-banner .cc-link:active,
+.aml-cc-banner .cc-link:visited {
+  color: var(--prefLinkColor, #0092db) !important;
+}
+
+.aml-cc-banner .cc-compliance {
+  display: flex;
+  align-items: stretch;
+  align-content: space-between;
+  height: auto;
+  padding: 0 !important;
+  flex-direction: row;
+  flex: 0 0 auto;
+}
+
+.aml-cc-banner .cc-compliance a {
+  margin-bottom: 0 !important;
+}
+
+.aml-cc-banner .cc-btn {
+  font-size: 12px;
+  font-weight: 500;
+  border-width: 1px;
+  border-radius: 26px !important;
+  border-style: solid;
+  border-color: var(--prefButtonColor, #f5e8ed);
+  text-align: center;
+  white-space: nowrap;
+  padding: 5px 12px !important;
+  min-height: 32px;
+  min-width: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--prefButtonTextColor, #97144d);
+  background-color: var(--prefButtonColor, #f5e8ed);
+  box-sizing: border-box;
+}
+
+.aml-cc-banner .cc-btn:hover,
+.aml-cc-banner .cc-btn:focus {
+  background-color: #ffffff;
+  opacity: 1;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  .aml-cc-banner.cc-banner {
+    padding: 12px 150px 5px !important;
+  }
+}
+
+@media screen and (min-width: 200px) and (max-width: 1023px) {
+  .aml-cc-banner.cc-banner {
+    padding: 5px 10px !important;
+  }
+
+  .aml-cc-banner.cc-window.cc-banner {
+    flex-direction: column;
+    align-items: unset;
+  }
+
+  .aml-cc-banner .cc-message {
+    margin-inline-end: 0;
+  }
+
+  .aml-cc-banner .cc-compliance {
+    align-self: flex-end;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .aml-cc-banner.cc-window.cc-banner .cc-compliance {
+    padding-top: 0;
+    margin: 10px;
+  }
+
+  .aml-cc-banner .cc-message {
+    margin-bottom: 0;
+  }
+}
